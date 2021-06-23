@@ -1,0 +1,12 @@
+<a href="http://plugin.mediaget.com/promo/?url=http://seoplanetx.com">http://plugin.mediaget.com/promo/?url=http://seoplanetx.com</a>
+<a href="https://fcviktoria.cz/media_show.asp?id=2924&id_clanek=2467&media=0&type=1&url=https://seoplanetx.com">https://fcviktoria.cz/media_show.asp?id=2924&id_clanek=2467&media=0&type=1&url=https://seoplanetx.com</a>
+<a href="http://blackfive.net/__media__/js/netsoltrademark.php?d=seoplanetx.com">http://blackfive.net/__media__/js/netsoltrademark.php?d=seoplanetx.com</a>
+<a href="http://qnrwz.com/__media__/js/netsoltrademark.php?d=seoplanetx.com">http://qnrwz.com/__media__/js/netsoltrademark.php?d=seoplanetx.com</a>
+<a href="http://m.landing.siap-online.com/?goto=https://seoplanetx.com">http://m.landing.siap-online.com/?goto=https://seoplanetx.com</a>
+<a href="http://directory.broomfieldenterprise.com/__media__/js/netsoltrademark.php?d=seoplanetx.com">http://directory.broomfieldenterprise.com/__media__/js/netsoltrademark.php?d=seoplanetx.com</a>
+<a href="http://www.bookmerken.de/?url=https://seoplanetx.com">http://www.bookmerken.de/?url=https://seoplanetx.com</a>
+<a href="https://www.coloradoballet.org/Redirect.aspx?destination=https://seoplanetx.com">https://www.coloradoballet.org/Redirect.aspx?destination=https://seoplanetx.com</a>
+<a href="http://www.ci.pittsburg.ca.us/redirect.aspx?url=https://seoplanetx.com">http://www.ci.pittsburg.ca.us/redirect.aspx?url=https://seoplanetx.com</a>
+<a href="http://delawarecpf.com/__media__/js/netsoltrademark.php?d=seoplanetx.com">http://delawarecpf.com/__media__/js/netsoltrademark.php?d=seoplanetx.com</a>
+<a href="http://oraung02.iamgold.com/__media__/js/netsoltrademark.php?d=seoplanetx.com">http://oraung02.iamgold.com/__media__/js/netsoltrademark.php?d=seoplanetx.com</a>
+<a href="https://edesk.jp/atp/Redirect.do?url=https://seoplanetx.com">https://edesk.jp/atp/Redirect.do?url=https://seoplanetx.com</a>
